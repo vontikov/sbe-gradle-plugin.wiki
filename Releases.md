@@ -1,0 +1,1 @@
+https://plugins.gradle.org/plugin/vontikov.sbe-generator-plugin
